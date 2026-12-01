@@ -81,7 +81,7 @@ smallstr = { version = "=0.3.1", optional = true, default-features = false, feat
 smallvec = { version = "=1.16.5", optional = true, default-features = false }
 smol_str = { version = "=0.3.7", optional = true, default-features = false, features = ["std"] }
 smartstring = { version = "=2.0.0", optional = true, default-features = false, features = ["std"] }
-sonic-rs = { version = "=0.5.11", optional = true }
+sonic-rs = { version = "=0.5.12", optional = true }
 thunderdome = { version = "=0.6.1", optional = true, default-features = false, features = ["std"] }
 tinyvec = { version = "=1.13.3", optional = true, default-features = false, features = ["alloc"] }
 
